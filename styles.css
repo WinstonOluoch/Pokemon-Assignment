@@ -1,0 +1,137 @@
+.pokemonCard {
+  position: relative;
+  width: 400px;
+  height: 560px;
+  background-color: hsl(48, 93%, 58%); /* Yellow base */
+  border: 12px solid #e0e0e0;
+  border-radius: 20px;
+  font-family: sans-serif;
+}
+
+
+.header {
+  position: absolute;
+  top: 10px;
+  left: 15px;
+  font-size: 12px;
+}
+
+.pokemonName {
+  position: absolute;
+  top: 20px;
+  left: 60px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.hpInfo {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+.artworkBox {
+  position: absolute;
+  top: 60px;
+  left: 25px;
+  width: 350px;
+  height: 200px;
+  background-color: #ddd;
+  border: 4px solid #999;
+}
+
+
+
+
+.speciesBar {
+  position: absolute;
+  top: 265px;
+  width: 100%;
+  text-align: center;
+  font-size: 10px;
+  font-style: italic;
+  background: #c0c0c0;
+}
+
+
+.abilitySection {
+  position: absolute;
+  top: 290px;
+  left: 20px;
+  width: 360px;
+}
+
+.abilityLabel {
+  color: red;
+  font-weight: bold;
+}
+
+.abilityName {
+  font-weight: bold;
+  font-size: 18px;
+  margin-left: 10px;
+}
+
+
+.attackSection {
+  position: absolute;
+  top: 380px;
+  left: 20px;
+  width: 360px;
+}
+
+.attackCost {
+  position: absolute;
+  left: 0;
+}
+
+.attackName {
+  position: absolute;
+  left: 80px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.attackDamage {
+  position: absolute;
+  right: 10px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.attackEffect {
+  position: absolute;
+  top: 30px;
+  left: 0;
+}
+
+
+.footerStats {
+  position: absolute;
+  bottom: 80px;
+  width: 100%;
+  font-size: 12px;
+}
+
+.weakness { position: absolute; left: 20px; }
+.resistance { position: absolute; left: 150px; }
+.retreat { position: absolute; right: 20px; }
+
+.bottomInfo {
+  position: absolute;
+  bottom: 10px;
+  left: 20px;
+  width: 360px;
+  font-size: 9px;
+}
+
+.flavorText {
+  text-align: right;
+  width: 200px;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
